@@ -13,6 +13,10 @@ build/
 # Miscellaneous
 .DS_Store
 *.pem
+._*
+.AppleDouble
+.LSOverride
+**/._*
 
 # Environment Variables
 .env
